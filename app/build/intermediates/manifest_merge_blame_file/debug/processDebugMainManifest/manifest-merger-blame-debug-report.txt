@@ -24,25 +24,26 @@
 16-->C:\Users\msalm\Desktop\API Project\Fruit-Disease-Detector-Mobile-App\app\src\main\AndroidManifest.xml:5:9-41
 17        android:supportsRtl="true"
 17-->C:\Users\msalm\Desktop\API Project\Fruit-Disease-Detector-Mobile-App\app\src\main\AndroidManifest.xml:6:9-35
-18        android:theme="@style/AppTheme" >
-18-->C:\Users\msalm\Desktop\API Project\Fruit-Disease-Detector-Mobile-App\app\src\main\AndroidManifest.xml:7:9-40
-19        <activity
-19-->C:\Users\msalm\Desktop\API Project\Fruit-Disease-Detector-Mobile-App\app\src\main\AndroidManifest.xml:8:9-15:20
-20            android:name="com.example.multifruitdiseasedetector.MainActivity"
-20-->C:\Users\msalm\Desktop\API Project\Fruit-Disease-Detector-Mobile-App\app\src\main\AndroidManifest.xml:9:13-41
-21            android:exported="true" >
-21-->C:\Users\msalm\Desktop\API Project\Fruit-Disease-Detector-Mobile-App\app\src\main\AndroidManifest.xml:10:13-36
-22            <intent-filter>
-22-->C:\Users\msalm\Desktop\API Project\Fruit-Disease-Detector-Mobile-App\app\src\main\AndroidManifest.xml:11:13-14:29
-23                <action android:name="android.intent.action.MAIN" />
-23-->C:\Users\msalm\Desktop\API Project\Fruit-Disease-Detector-Mobile-App\app\src\main\AndroidManifest.xml:12:17-69
-23-->C:\Users\msalm\Desktop\API Project\Fruit-Disease-Detector-Mobile-App\app\src\main\AndroidManifest.xml:12:25-66
-24
-25                <category android:name="android.intent.category.LAUNCHER" />
-25-->C:\Users\msalm\Desktop\API Project\Fruit-Disease-Detector-Mobile-App\app\src\main\AndroidManifest.xml:13:17-77
-25-->C:\Users\msalm\Desktop\API Project\Fruit-Disease-Detector-Mobile-App\app\src\main\AndroidManifest.xml:13:27-74
-26            </intent-filter>
-27        </activity>
-28    </application>
-29
-30</manifest>
+18        android:testOnly="true"
+19        android:theme="@style/AppTheme" >
+19-->C:\Users\msalm\Desktop\API Project\Fruit-Disease-Detector-Mobile-App\app\src\main\AndroidManifest.xml:7:9-40
+20        <activity
+20-->C:\Users\msalm\Desktop\API Project\Fruit-Disease-Detector-Mobile-App\app\src\main\AndroidManifest.xml:8:9-15:20
+21            android:name="com.example.multifruitdiseasedetector.MainActivity"
+21-->C:\Users\msalm\Desktop\API Project\Fruit-Disease-Detector-Mobile-App\app\src\main\AndroidManifest.xml:9:13-41
+22            android:exported="true" >
+22-->C:\Users\msalm\Desktop\API Project\Fruit-Disease-Detector-Mobile-App\app\src\main\AndroidManifest.xml:10:13-36
+23            <intent-filter>
+23-->C:\Users\msalm\Desktop\API Project\Fruit-Disease-Detector-Mobile-App\app\src\main\AndroidManifest.xml:11:13-14:29
+24                <action android:name="android.intent.action.MAIN" />
+24-->C:\Users\msalm\Desktop\API Project\Fruit-Disease-Detector-Mobile-App\app\src\main\AndroidManifest.xml:12:17-69
+24-->C:\Users\msalm\Desktop\API Project\Fruit-Disease-Detector-Mobile-App\app\src\main\AndroidManifest.xml:12:25-66
+25
+26                <category android:name="android.intent.category.LAUNCHER" />
+26-->C:\Users\msalm\Desktop\API Project\Fruit-Disease-Detector-Mobile-App\app\src\main\AndroidManifest.xml:13:17-77
+26-->C:\Users\msalm\Desktop\API Project\Fruit-Disease-Detector-Mobile-App\app\src\main\AndroidManifest.xml:13:27-74
+27            </intent-filter>
+28        </activity>
+29    </application>
+30
+31</manifest>

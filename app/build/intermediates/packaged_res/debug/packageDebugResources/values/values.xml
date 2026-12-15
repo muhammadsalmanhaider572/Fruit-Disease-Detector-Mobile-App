@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cream">#F7F8F2</color>
+    <color name="green_100">#E9F3E9</color>
+    <color name="green_600">#3D8054</color>
+    <color name="green_700">#2F6B45</color>
+    <color name="green_900">#173D2B</color>
+    <color name="ink">#1E2C22</color>
+    <color name="line">#E4E9E0</color>
+    <color name="muted">#6E796F</color>
+    <color name="orange">#D88A37</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">Orchard Care</string>
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">@color/green_700</item>
+        <item name="android:statusBarColor">@color/green_900</item>
+        <item name="android:navigationBarColor">@color/cream</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowBackground">@color/cream</item>
+    </style>
+</resources>

@@ -1,0 +1,18 @@
+com.example.multifruitdiseasedetector
+color cream
+color green_100
+color green_600
+color green_700
+color green_900
+color ink
+color line
+color muted
+color orange
+color white
+drawable bg_button
+drawable bg_hero
+drawable bg_outline
+drawable bg_soft_green
+drawable ic_orchard_care
+string app_name
+style AppTheme

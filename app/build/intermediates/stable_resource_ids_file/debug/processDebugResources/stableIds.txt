@@ -1,0 +1,17 @@
+com.example.multifruitdiseasedetector:string/app_name = 0x7f030000
+com.example.multifruitdiseasedetector:drawable/bg_soft_green = 0x7f020003
+com.example.multifruitdiseasedetector:drawable/bg_outline = 0x7f020002
+com.example.multifruitdiseasedetector:drawable/bg_button = 0x7f020000
+com.example.multifruitdiseasedetector:color/line = 0x7f010006
+com.example.multifruitdiseasedetector:style/AppTheme = 0x7f040000
+com.example.multifruitdiseasedetector:color/ink = 0x7f010005
+com.example.multifruitdiseasedetector:color/green_700 = 0x7f010003
+com.example.multifruitdiseasedetector:color/orange = 0x7f010008
+com.example.multifruitdiseasedetector:color/green_600 = 0x7f010002
+com.example.multifruitdiseasedetector:color/white = 0x7f010009
+com.example.multifruitdiseasedetector:color/muted = 0x7f010007
+com.example.multifruitdiseasedetector:color/cream = 0x7f010000
+com.example.multifruitdiseasedetector:drawable/bg_hero = 0x7f020001
+com.example.multifruitdiseasedetector:color/green_100 = 0x7f010001
+com.example.multifruitdiseasedetector:drawable/ic_orchard_care = 0x7f020004
+com.example.multifruitdiseasedetector:color/green_900 = 0x7f010004

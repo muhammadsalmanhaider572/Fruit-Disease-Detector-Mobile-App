@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "C:\\Users\\msalm\\.gradle\\daemon\\9.3.1\\com.example.multifruitdiseasedetector.app-debug-3:\\drawable_ic_orchard_care.xml.flat",
+        "source": "C:\\Users\\msalm\\.gradle\\daemon\\9.3.1\\com.example.multifruitdiseasedetector.app-main-5:\\drawable\\ic_orchard_care.xml"
+    },
+    {
+        "merged": "C:\\Users\\msalm\\.gradle\\daemon\\9.3.1\\com.example.multifruitdiseasedetector.app-debug-3:\\drawable_bg_hero.xml.flat",
+        "source": "C:\\Users\\msalm\\.gradle\\daemon\\9.3.1\\com.example.multifruitdiseasedetector.app-main-5:\\drawable\\bg_hero.xml"
+    },
+    {
+        "merged": "C:\\Users\\msalm\\.gradle\\daemon\\9.3.1\\com.example.multifruitdiseasedetector.app-debug-3:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\msalm\\.gradle\\daemon\\9.3.1\\com.example.multifruitdiseasedetector.app-main-5:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\msalm\\.gradle\\daemon\\9.3.1\\com.example.multifruitdiseasedetector.app-debug-3:\\drawable_bg_button.xml.flat",
+        "source": "C:\\Users\\msalm\\.gradle\\daemon\\9.3.1\\com.example.multifruitdiseasedetector.app-main-5:\\drawable\\bg_button.xml"
+    },
+    {
+        "merged": "C:\\Users\\msalm\\.gradle\\daemon\\9.3.1\\com.example.multifruitdiseasedetector.app-debug-3:\\drawable_bg_soft_green.xml.flat",
+        "source": "C:\\Users\\msalm\\.gradle\\daemon\\9.3.1\\com.example.multifruitdiseasedetector.app-main-5:\\drawable\\bg_soft_green.xml"
+    },
+    {
+        "merged": "C:\\Users\\msalm\\.gradle\\daemon\\9.3.1\\com.example.multifruitdiseasedetector.app-debug-3:\\drawable_bg_outline.xml.flat",
+        "source": "C:\\Users\\msalm\\.gradle\\daemon\\9.3.1\\com.example.multifruitdiseasedetector.app-main-5:\\drawable\\bg_outline.xml"
+    }
+]

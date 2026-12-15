@@ -1,0 +1,62 @@
+{
+    "logs": [
+        {
+            "outputFile": "C:\\Users\\msalm\\.gradle\\daemon\\9.3.1\\com.example.multifruitdiseasedetector.app-debug-3:\\values_values.arsc.flat",
+            "map": [
+                {
+                    "source": "C:\\Users\\msalm\\Desktop\\API Project\\Fruit-Disease-Detector-Mobile-App\\app\\src\\main\\res\\values\\themes.xml",
+                    "from": {
+                        "startLines": "1",
+                        "startColumns": "4",
+                        "startOffsets": "17",
+                        "endLines": "8",
+                        "endColumns": "12",
+                        "endOffsets": "501"
+                    },
+                    "to": {
+                        "startLines": "13",
+                        "startColumns": "4",
+                        "startOffsets": "519",
+                        "endLines": "20",
+                        "endColumns": "12",
+                        "endOffsets": "996"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\msalm\\Desktop\\API Project\\Fruit-Disease-Detector-Mobile-App\\app\\src\\main\\res\\values\\strings.xml",
+                    "from": {
+                        "startLines": "1",
+                        "startColumns": "4",
+                        "startOffsets": "17",
+                        "endColumns": "49",
+                        "endOffsets": "62"
+                    },
+                    "to": {
+                        "startLines": "12",
+                        "startColumns": "4",
+                        "startOffsets": "469",
+                        "endColumns": "49",
+                        "endOffsets": "514"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\msalm\\Desktop\\API Project\\Fruit-Disease-Detector-Mobile-App\\app\\src\\main\\res\\values\\colors.xml",
+                    "from": {
+                        "startLines": "5,4,3,2,1,6,9,7,10,8",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "197,152,107,62,17,238,359,277,399,318",
+                        "endColumns": "39,43,43,43,43,37,38,39,40,39",
+                        "endOffsets": "232,191,146,101,56,271,393,312,435,353"
+                    },
+                    "to": {
+                        "startLines": "2,3,4,5,6,7,8,9,10,11",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,95,139,183,227,271,309,348,388,429",
+                        "endColumns": "39,43,43,43,43,37,38,39,40,39",
+                        "endOffsets": "90,134,178,222,266,304,343,383,424,464"
+                    }
+                }
+            ]
+        }
+    ]
+}

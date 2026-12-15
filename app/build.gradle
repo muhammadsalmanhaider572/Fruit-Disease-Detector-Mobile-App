@@ -1,0 +1,40 @@
+// Android application module included by the root settings.gradle.
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.example.multifruitdiseasedetector'
+    compileSdk 37
+
+    defaultConfig {
+        applicationId 'com.example.multifruitdiseasedetector'
+        minSdk 23
+        targetSdk 35
+        versionCode 1
+        versionName '1.0'
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+def sdkProperties = new Properties()
+def sdkPropertiesFile = rootProject.file('local.properties')
+if (sdkPropertiesFile.exists()) {
+    sdkPropertiesFile.withInputStream { sdkProperties.load(it) }
+}
+def adbExecutable = new File(sdkProperties.getProperty('sdk.dir', ''), 'platform-tools/adb.exe')
+if (!adbExecutable.isFile()) {
+    throw new RuntimeException("Android SDK adb was not found at ${adbExecutable}. Check sdk.dir in local.properties.")
+}
+
+tasks.register('installAndLaunchDebug', Exec) {
+    group = 'application'
+    description = 'Installs and opens Orchard Care on a connected Android device.'
+    dependsOn 'installDebug'
+    commandLine adbExecutable.absolutePath, 'shell', 'am', 'start', '-n',
+            "${android.defaultConfig.applicationId}/.MainActivity"
+}
